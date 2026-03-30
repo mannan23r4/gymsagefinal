@@ -1,0 +1,32 @@
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
+.fleet/
+
+# Environment and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Dependencies
+/node_modules/
+/vendor/
+backendcode/node_modules/
+backendcode/vendor/
+frontendcode/node_modules/
+
+# Build outputs and caches
+frontendcode/dist/
+backendcode/public/build/
+backendcode/public/hot
+backendcode/storage/*.key
+backendcode/storage/logs/*.log
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
